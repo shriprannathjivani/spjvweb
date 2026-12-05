@@ -30,7 +30,7 @@ export const temples = [
   { id: 29, image: "/temples/Scranton%20penssylvania%20,USA%20Mandir.png", name: "श्री प्राणनाथ जी मंदिर (USA)", address: "स्क्रैंटन पेनसिल्वेनिया, यूएसए मंदिर", lat: 41.4090, lng: -75.6624 },
   { id: 30, image: "/temples/moyad_temple.png", name: "श्री कृष्ण प्रणामी मंदिर, मोयद", address: "मोयद, तालुका: प्रांतिज, जिला: साबरकांठा, गुजरात", lat: 23.3600, lng: 73.0500 },
   { id: 31, image: "/temples/Pural_gujarat_temp.png", name: "श्री प्राणनाथ जी मंदिर पुराल", address: "गाँव: पुराल, तालुका: हिम्मतनगर, गुजरात", lat: 23.5980, lng: 72.9710 },
-  { id: 32, image: "/temples/allahbad_temp.png", name: "प्रयागराज (इलाहाबाद) मंदिर", address: "19/15, नेहरू नगर, मीरापुर, प्रयागराज", lat: 25.4358, lng: 81.8463 },
+  { id: 32, image: "/temples/shrikrishnapranamitemplePrayagraj2.jpeg", name: "श्री कृष्ण प्रणामी मंदिर, प्रयागराज (इलाहाबाद) मंदिर", address: "19/15, नेहरू नगर, मीरापुर, उत्तर प्रदेश 211003", lat: 25.428458736591228, lng: 81.8288986661864 },
   { id: 33, image: "/temples/Gurugram_panna_temp.png", name: "श्री प्राणनाथजी मंदिर गुरुग्राम", address: "परनामी भवन, आर्यन हॉस्पिटल के पास, शिवपुरी, गुरुग्राम", lat: 28.4595, lng: 77.0266 },
   { id: 34, image: "/temples/bahraich_panna_temp.png", name: "श्री कृष्ण प्रणामी मंदिर बहराइच", address: "ग्राम बेलभरिया पोस्ट विशुनापुर जिला बहराईच", lat: 27.5750, lng: 81.5950 },
   { id: 35, image: "/temples/nepal_salakpul_panna_temp.png", name: "श्री कृष्ण प्रणामी मंदीर - सलकपुर (नेपाल)", address: "सलकपुर नेपाल", lat: 27.5186, lng: 87.2718 },
@@ -45,4 +45,5 @@ export const temples = [
   { id: 44, image: "/temples/delhi_pritampura_temp.png", name: "श्री प्राणनाथ जी मंदिर - पीतमपुरा, दिल्ली", address: "ब्लॉक SU, उत्तरी पीतमपुरा, दिल्ली, 110034", lat: 28.7041, lng: 77.1300 },
   { id: 45, image: "/temples/hakikatnagar_delhi_temp.png", name: "श्री कृष्ण प्रणामी मंदिर - हकीकत नगर, दिल्ली", address: "78, हकीकत नगर, ओट्रम लाइन्स, दिल्ली", lat: 28.6920, lng: 77.2060 },
   { id: 46, image: "/temples/mukund_dhaam_mandir_temp.png", name: "श्री स्वामी मुकुन्द धाम - लखनऊ", address: "मुन्शीगंज, मलिहाबाद, लखनऊ, उत्तर प्रदेश", lat: 26.9200, lng: 80.7100 },
+  { id: 47, image: "/temples/mukund_dhaam_mandir_temp.png", name: "परमहंस पीठ", address: "कंचनपुर मटियारी, लखनऊ, उत्तर प्रदेश", lat: 26.890140916392205, lng:  81.03595935319468 },
 ];
