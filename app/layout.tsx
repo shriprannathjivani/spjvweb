@@ -9,6 +9,7 @@ import BodyWrapper from "@/components/BodyWrapper";
 import ScrollToTop from "@/components/ScrollToTop"
 import { Toaster } from "sonner";
 import Script from 'next/script'
+import { Suspense } from "react";
 
 // 1. Define Open Graph and standard metadata
 export const metadata = {
@@ -85,6 +86,7 @@ export default function RootLayout({
         <link rel="icon" href={`${basePath}/spjv logo favicon.png`} sizes="any" />
       </head>
       <body lang="en" className="hero-bg font-arya" >
+        <Suspense fallback={<div className="h-16" />}>
         <Toaster />
         <BodyWrapper>
           <FallingLeaves />
@@ -94,6 +96,7 @@ export default function RootLayout({
           <ScrollToTop />
           <Footer />
         </BodyWrapper>
+        </Suspense>
       </body>
     </html>
   );

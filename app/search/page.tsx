@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useMemo, useRef } from "react";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import Fuse from "fuse.js";
+import Image from "@/components/BaseImage";
 import {
   Search,
   X,
@@ -616,7 +617,7 @@ export default function Page() {
               className={clsx(
                 "flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition-all border",
                 isExactMatch
-                   ? "bg-green-100 text-green-900 border border-green-600"
+                  ? "bg-green-100 text-green-900 border border-green-600"
                   : "bg-gray-100/80 hover:bg-gray-200/80 text-gray-600"
               )}
             >
@@ -642,18 +643,24 @@ export default function Page() {
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {booksMap.map((b) => (
                 <div
                   key={b.name}
                   onClick={() => handleSelectBook(b.name)}
-                  className="group relative bg-white/70 backdrop-blur-xl p-5 rounded-3xl border border-white/60 hover:border-orange-400/50 shadow-lg shadow-orange-500/5 hover:shadow-xl hover:shadow-orange-500/10 hover:-translate-y-1 transition-all duration-300 cursor-pointer space-y-4"
+                  className="group relative bg-white backdrop-blur-xl p-5 rounded-3xl border border-white/60 hover:border-orange-400/50 shadow-lg shadow-orange-500/5 hover:shadow-xl hover:shadow-orange-500/10 hover:-translate-y-1 transition-all duration-300 cursor-pointer space-y-4"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3.5 min-w-0">
-                      <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-orange-500 to-amber-400 p-0.5 shadow-md shadow-orange-500/20 group-hover:scale-105 transition-transform shrink-0">
-                        <div className="w-full h-full bg-white rounded-[14px] flex items-center justify-center text-orange-600">
-                          <BookOpen size={22} />
+                      <div className=" group-hover:scale-105 transition-transform shrink-0">
+                        <div className="w-full h-full bg-white  flex items-center justify-center ">
+                          <Image
+                            src="/ic_book_search.png"
+                            alt=""
+                            width={72}
+                            height={72}
+                            className="object-contain -scale-x-100"
+                          />
                         </div>
                       </div>
                       <div className="min-w-0">

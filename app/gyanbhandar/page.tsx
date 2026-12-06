@@ -11,6 +11,7 @@ import { BOOKS, quotes, songs, VIDEO_CATEGORIES, sahiyogitaList } from "@/lib/gy
 import { articles } from "@/lib/articles";
 import useEmblaCarousel from "embla-carousel-react"
 import { OrbitingCircles } from "@/components/ui/orbiting-circles"
+import { Suspense } from "react";
 import {
   File, Search, Settings, Heart,
   Share2,
@@ -232,6 +233,7 @@ export default function Gyanbhandar() {
 
   return (
     <>
+    <Suspense fallback={<div>Loading...</div>}>
       {!isMobile ? (
         <LetterGlitch
           glitchSpeed={50}
@@ -719,6 +721,7 @@ export default function Gyanbhandar() {
           </motion.div>
         </section>
       </div>
+      </Suspense>
     </>
   );
 }
